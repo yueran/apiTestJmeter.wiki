@@ -80,6 +80,7 @@ Note that all the ${Variables} are saved in the conf.csv file.
 
 
 3. Re-structure the json template
+
 3.1 Update the json template
 
 Now we have a new section for the api authentication, so we need to change the json template to include the new authentication section.
@@ -105,6 +106,7 @@ ${__eval(${STR_PARAMS_AUTH})}
     "jsonrpc":"${__eval(${STR_JSONRPC})}"
 
 }
+
 3.2 Update the data csv file
 
 Add 'STR_PARAMS_AUTH' between the 'STR_PARAMS' and the 'STR_JSONRPC'
