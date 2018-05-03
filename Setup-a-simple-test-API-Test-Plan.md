@@ -50,9 +50,9 @@ Right click the thread group you just created in step 1 and select 'Add' -> 'Con
 
 {
 
-    "id": "name-list",
+    "id": "example-list",
 
-    "method": "name-list",
+    "method": "example-list",
 
     "params":{
 
