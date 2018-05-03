@@ -21,7 +21,7 @@ An example of api-auth json request would be:
 
             "Administrator",           
 
-"password":
+     "password":
 
             "admin"
 
