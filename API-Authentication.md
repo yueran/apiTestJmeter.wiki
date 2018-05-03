@@ -5,30 +5,6 @@ API Authentication Introduction
 
 In most of the cases, the API always have authentication to ensure better security. 
 
-In Cinema CMS, we have method: api-auth to do the authentication.
-
-Method: api-auth
-
-Return a valid token string which can be used to call other methods which require authentication. A token is valid for 30 minutes after the last successful use. Username and password are the same as the one used to login to the DCP CMS site.
-
-Parameters:
-
-    username(string): The file path for the ingest. (in JSON format)
-
-Required: True
-
-    password(string): The name of the ingest. (in JSON format)
-
-Required: True
-
-Return Value: (string) valid token
-
-
-To enable API Authentication:
-
-From your test Cinema CMS, browse to CMS Admin -> API and enable Json RPC 2.0 API
-
-
 API Authentication Setup
 
 An example of api-auth json request would be:
