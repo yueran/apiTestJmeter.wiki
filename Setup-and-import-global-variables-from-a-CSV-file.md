@@ -21,30 +21,9 @@ Setup and import global variables from a CSV file
 In order to use the feature of importing variables from csv file, you need a Jmeter plugin called Variables From CSV File, which is not initially in the JMeter application. The Variables From CSV File plugin is available in Extras Set of the Custom Plugins for Apache JMeter 
 
  To add the plugin into your Jmeter:
-
     Extract the Jmeter plugin to your test machine
-
     Copy the JMeterPlugins-Extras.jar to the /lib/ext/ folder of your Jmeter installation director
-
-
-
-
-
-
-
-
-
-
     Restart JMeter
-
-
-
-
-
-
-
-                           
-
 
 2. Create a CSV file 
 
@@ -52,11 +31,11 @@ Create a csv file somewhere in your jmeter project folder. Here I put it in the 
 
 And put the following lines in it:
 
-HOST$10.7.208.120
+HOST$192.168.1.2
 
 PORT$8080
 
-PATH$/kencast-dcp/json-rpc-api-call
+PATH$/yourProjectPath/json-rpc-api-call
 
  Here, I name this csv file as conf.csv
 
