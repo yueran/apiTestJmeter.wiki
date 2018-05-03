@@ -45,7 +45,7 @@ Right click the thread group you just created in step 1 and select 'Add' -> 'Con
     HTTP Request Method is 'POST'
     Server Name or IP is the test server name/ip
     Port Number
-    Path: ${path}/json-rpc-api-call 
+    Path: /yourProjectPath/json-rpc-api-call 
     Add Json request in the Parameters value with the following lines:
 
 {
